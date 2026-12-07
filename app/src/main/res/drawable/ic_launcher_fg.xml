@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: Spark star centred in the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="24"
+        android:translateY="24">
+        <path
+            android:fillColor="#0E0E12"
+            android:pathData="M60,8C64,40 80,56 112,60C80,64 64,80 60,112C56,80 40,64 8,60C40,56 56,40 60,8Z" />
+    </group>
+</vector>

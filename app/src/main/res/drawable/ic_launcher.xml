@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spark app icon (same as brand/svg/knoor-app-icon.svg). Used on Android 7-7.1 and in the app header. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#C8F53C"
+        android:pathData="M28,0h64a28,28 0 0 1 28,28v64a28,28 0 0 1 -28,28h-64a28,28 0 0 1 -28,-28v-64a28,28 0 0 1 28,-28z" />
+    <group
+        android:scaleX="0.75"
+        android:scaleY="0.75"
+        android:translateX="15"
+        android:translateY="15">
+        <path
+            android:fillColor="#0E0E12"
+            android:pathData="M60,8C64,40 80,56 112,60C80,64 64,80 60,112C56,80 40,64 8,60C40,56 56,40 60,8Z" />
+    </group>
+</vector>

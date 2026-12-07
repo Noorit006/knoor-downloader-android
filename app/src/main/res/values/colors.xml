@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#0E0E12</color>
+    <color name="ink2">#17171D</color>
+    <color name="ink3">#26262F</color>
+    <color name="lime">#C8F53C</color>
+    <color name="text">#F4F4F0</color>
+    <color name="muted">#9A9AA3</color>
+</resources>

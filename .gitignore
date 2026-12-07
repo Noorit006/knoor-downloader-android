@@ -1,0 +1,9 @@
+build/
+.gradle/
+.idea/
+local.properties
+*.iml
+# signing key: NEVER commit
+signing/
+*.jks
+*.keystore

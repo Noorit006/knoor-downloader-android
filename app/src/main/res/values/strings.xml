@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">K.Noor Downloader</string>
+    <string name="tagline">YouTube · Facebook · Instagram — public videos</string>
+    <string name="label_link">Video link</string>
+    <string name="hint_link">Paste or share a link here</string>
+    <string name="paste">Paste</string>
+    <string name="clear">Clear</string>
+    <string name="label_quality">Quality</string>
+    <string name="q_best">Best</string>
+    <string name="q_1080">1080p</string>
+    <string name="q_720">720p</string>
+    <string name="q_480">480p</string>
+    <string name="q_mp3">Audio MP3</string>
+    <string name="download">Download</string>
+    <string name="cancel">Cancel</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="saved">Saved ✓</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="where">Files are saved in: Download / K.Noor Downloader</string>
+    <string name="update_engine">Update engine</string>
+    <string name="engine_version">Engine: yt-dlp %1$s</string>
+    <string name="updating">Updating engine…</string>
+    <string name="up_to_date">Engine is already up to date</string>
+    <string name="updated">Engine updated</string>
+    <string name="update_failed">Update failed. Check internet.</string>
+    <string name="footer">Free app by K.Noor Tools · Download only videos you have the right to save.</string>
+    <string name="eta">%1$s left</string>
+
+    <string name="stage_engine">Starting engine… (first time can take 30 s)</string>
+    <string name="stage_info">Reading video info…</string>
+    <string name="stage_download">Downloading</string>
+    <string name="stage_convert">Converting</string>
+    <string name="stage_save">Saving to Downloads…</string>
+
+    <string name="channel_name">Downloads</string>
+    <string name="notif_done">Download complete</string>
+    <string name="notif_failed">Download failed</string>
+
+    <string name="err_link">Paste a valid video link first</string>
+    <string name="err_busy">A download is already running</string>
+    <string name="err_clipboard">Clipboard is empty</string>
+    <string name="err_storage">Storage permission is needed to save files</string>
+    <string name="err_no_file">No file was produced</string>
+    <string name="err_no_player">No app found to open this file</string>
+</resources>
